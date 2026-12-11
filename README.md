@@ -216,7 +216,8 @@ The project can also be deployed using GitHub Pages.
 
 This project is intended to be distributed under the MIT License.
 
-See the `LICENSE` file in the repository for licensing details.
+See [`LICENSE`](https://github.com/Starvixhub/LinkFlow-Seamless-Workflow-Integration-Automation//blob/main/LICENSE) for details.
+
 
 ---
 
